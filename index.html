@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard | Cyber Safety Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>🛡️ PhishGuard</h1>
+            <p>Think Before You Click</p>
+        </header>
+
+        <section class="quiz-card">
+            <div class="top">
+                <span>CYBER SAFETY CHALLENGE</span>
+                <span id="progress">1 / 5</span>
+            </div>
+
+            <div class="progress-bg">
+                <div id="progressBar"></div>
+            </div>
+
+            <h2 id="question">Loading question...</h2>
+
+            <div id="options"></div>
+
+            <p id="feedback"></p>
+
+            <button id="nextBtn" disabled>Next Question →</button>
+
+            <div id="result" hidden>
+                <h2>Quiz Completed!</h2>
+                <p id="finalScore"></p>
+                <p id="finalMessage"></p>
+                <button onclick="restartQuiz()">Try Again</button>
+            </div>
+        </section>
+
+        <footer>
+            <p>Stay Alert. Stay Secure.</p>
+            <small>Educational project | Phishing Awareness</small>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
